@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { DebounceInput } from "react-debounce-input";
 import "./App.css";
 
 function App() {
@@ -31,8 +32,10 @@ function App() {
         <h1>Find a Book</h1>
       </header>
       <section>
-        <input
+        <DebounceInput
           type="text"
+          minLength={2}
+          debounceTimeout={400}
           value={query}
           onChange={(event) => setQuery(event.target.value)}
         />
