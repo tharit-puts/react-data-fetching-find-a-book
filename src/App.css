@@ -1,4 +1,20 @@
 .App {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 1rem;
   font-size: x-large;
   margin-left: 20px;
+}
+
+.books {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.books h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
 }
